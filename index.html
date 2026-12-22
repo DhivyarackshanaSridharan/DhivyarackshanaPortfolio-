@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhivyarackshana Sridharan | Networking and IT Security</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1b2a;--panel:#14283d;--line:#35597a;--text:#e6eef5;--mute:#a9bdd0;--link:#6fd3ff;--on:#ffc857}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+main,nav,footer{max-width:900px;margin:auto;padding:0 20px}
+a{color:var(--link)}nav{display:flex;gap:20px;flex-wrap:wrap;padding-top:16px}
+h1,h2,h3,.term,.node{font-family:"IBM Plex Mono",monospace}
+h1{font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.2;margin:0 0 12px}
+h2{font-size:1.2rem;margin:56px 0 16px;border-bottom:1px solid var(--line);padding-bottom:8px}
+h2::before{content:"$ ";color:var(--on)}h3{font-size:1rem;margin:0 0 4px}
+.hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap-reverse;margin-top:40px}.hero>div{flex:1 1 320px}
+.hero img{width:220px;height:220px;border-radius:50%;border:3px solid var(--on)}
+.map{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:40px;padding-top:28px}
+.map::before{content:"";position:absolute;top:0;left:12.5%;right:12.5%;border-top:2px solid var(--line)}
+.node{position:relative;background:var(--panel);color:var(--text);border:2px solid var(--line);border-radius:8px;padding:12px 2px;cursor:pointer;font-size:.8rem}
+.node::before{content:"";position:absolute;left:50%;top:-30px;height:28px;border-left:2px solid var(--line)}
+.node:hover,.node:focus-visible,.node[aria-pressed=true]{border-color:var(--on);color:var(--on)}
+.term{background:#06101b;border:1px solid var(--line);border-radius:8px;padding:14px;margin-top:12px;font-size:.85rem;min-height:88px}
+.item{border-left:2px solid var(--line);padding-left:16px;margin-bottom:24px}.item p{margin:0}
+.tools{color:var(--mute);font-size:.9rem}footer{padding-block:48px}
+</style></head><body>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<main>
+<header class="hero"><div><h1>Dhivyarackshana Sridharan</h1>
+<p>Networking and IT Security student at Ontario Tech University. I build and troubleshoot Cisco networks and test systems for security weaknesses.</p>
+<p class="tools">Scarborough, Ontario. Interested in networking lab, network operations, IT support and cybersecurity roles.</p></div>
+<img src="photo.jpg" alt="Dhivyarackshana Sridharan"></header>
+
+<div class="map" aria-label="Network map of this page">
+<button class="node" data-t="projects">Projects</button><button class="node" data-t="experience">Experience</button><button class="node" data-t="skills">Skills</button><button class="node" data-t="contact">Contact</button></div>
+<div class="term" aria-live="polite">$ <span id="cmd">select a device on the map</span><br><span id="out"></span></div>
+
+<h2 id="about">about</h2>
+<p>I’m in the Bachelor of Information Technology (Honours) program, expected to graduate in 2028. I was named to the Dean’s Honours List in 2025 and 2026. I’m also a member of the Networking &amp; IT Security Students’ Association and Women in Technology.</p>
+
+<h2 id="projects">projects</h2>
+<div class="item"><h3>Ammolite spoofing assessment</h3><p>Contributed to a framework for testing whether Ammolite optical fingerprints can be faked, with threat modelling, attack workflows and Python test scripts. Employer feedback: 5/5. <a href="https://github.com/DhivyarackshanaSridharan/ammolite-spoof-testing">View on GitHub</a></p><p class="tools">Python, ISO/IEC 30107</p></div>
+<div class="item"><h3>Multi-site network troubleshooting</h3><p>Resolved eight faults across Toronto, Chicago and London sites, covering routing, NAT and switching.</p><p class="tools">Cisco IOS, EIGRP, eBGP, DMVPN, IPsec, HSRP, IPv4/IPv6</p></div>
+<div class="item"><h3>OWASP Juice Shop security test</h3><p>Validated a broken access control (IDOR) flaw in a lab, documented the fix and gave a live demo.</p><p class="tools">Kali Linux, Burp Suite, VMware</p></div>
+<div class="item"><h3>Robot cat</h3><p>Programmed a four-legged ESP32 robot with 12 servos, distance and motion sensors, Bluetooth control and an emergency stop.</p><p class="tools">MicroPython, inverse kinematics</p></div>
+<h3>More work</h3>
+<ul><li>Raspberry Pi network monitoring and device security testing</li><li>Cat5e cabling and Cisco switch configuration lab</li><li>AWS and Ubuntu cloud deployment</li><li>Three deployed web apps (JavaScript, EJS, MySQL, Render)</li></ul>
+
+<h2 id="experience">experience</h2>
+<div class="item"><h3>Student Ambassador, Wavemakers Network</h3><p class="tools">2026 to present</p><p>Promote the program to Ontario Tech students through LinkedIn and the Career Centre.</p></div>
+<div class="item"><h3>Riipen Level UP Participant, LUCENTARA / Dinosty Fossils</h3><p class="tools">October to December 2026</p><p>Security assessment, technical report and public GitHub deliverables.</p></div>
+<div class="item"><h3>Research Lead, Riipen Labs (Susgrainable Health Foods)</h3><p class="tools">September to October 2026</p><p>Led research on a five-person team and helped shape a tradeshow-to-brewery onboarding playbook.</p></div>
+
+<h2 id="skills">skills</h2>
+<p><b>Networking:</b> Cisco IOS, routing, VLANs, NAT, ACLs, VPNs, structured cabling, Wireshark, Packet Tracer</p>
+<p><b>Security:</b> penetration testing, Burp Suite, OWASP, threat modelling, cryptography</p>
+<p><b>Systems and code:</b> Windows, Linux, VMware, AWS, Python, Java, JavaScript, HTML, CSS, MySQL</p>
+
+<h2 id="contact">contact</h2>
+<p><a href="mailto:dhivyarackshana.sridharan@ontariotechu.net">Email me</a><br><a href="https://www.linkedin.com/in/dhivyarackshana-sridharan-08402b397">LinkedIn</a><br><a href="https://github.com/DhivyarackshanaSridharan">GitHub</a></p>
+</main><footer>© 2026 Dhivyarackshana Sridharan</footer>
+<script>
+const info={projects:"4 featured projects found",experience:"3 roles found",skills:"networking, security, systems: up",contact:"email, LinkedIn, GitHub: reachable"};
+document.querySelectorAll('.node').forEach(b=>{b.setAttribute('aria-pressed','false');b.onclick=()=>{const t=b.dataset.t;
+document.querySelectorAll('.node').forEach(n=>n.setAttribute('aria-pressed',n===b));
+cmd.textContent='show '+t;out.textContent=info[t];document.getElementById(t).scrollIntoView()}});
+</script></body></html>
